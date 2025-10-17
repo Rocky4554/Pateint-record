@@ -1,100 +1,175 @@
-🏥 Jarurat Care – Patient Records Dashboard
-📋 Objective
+# 🏥 Jarurat Care – Patient Records Dashboard
 
-This project was built as part of an internship assignment to assess skills in React, state management, and API integration by creating a simple and functional Patient Records Dashboard.
+A responsive patient management dashboard built with React and Next.js for the Jarurat Care internship assignment.
 
-🚀 Features
-🏠 Landing Page
+---
 
-Simple header with Jarurat Care logo/name.
+## 📋 Project Overview
 
-Navigation bar with links: Home, Patients, About.
+This project is a Patient Records Dashboard that allows users to view, search, and manage patient information. It demonstrates skills in React, state management, API integration, and responsive design.
 
-Clean and responsive hero section introducing the app.
+---
 
-👩‍⚕️ Patients Page (Main Task)
+## ✨ Features
 
-Fetches patient data (mock data or from a public API).
+### 1. Landing Page
+- Header with Jarurat Care branding
+- Navigation bar with links: Home, Patients, About
+- Clean and responsive hero section
 
-Displays patients in a responsive card/grid layout showing:
+### 2. Patients Page
+- Fetches and displays patient data from API
+- Responsive card/grid layout showing:
+  - Patient Name
+  - Email (Contact)
+  - Address
+  - Patient ID
+- **Search Bar** to filter patients by name, email, or address
+- **View Details** button on each card that navigates to a detailed patient page
+- Edit and Delete functionality for each patient
 
-Name
+### 3. Patient Details Page
+- Comprehensive view of individual patient information
+- Professional medical-themed interface
+- Back navigation to return to patient list
 
-Age
+### 4. State Management
+- React Hooks (`useState`, `useEffect`) for managing:
+  - Patient list
+  - Search query
+  - Edit mode state
+  - Selected patient details
 
-Contact Info
+### 5. UI & Styling
+- Fully responsive design (desktop, tablet, mobile)
+- Styled with Tailwind CSS
+- Smooth hover animations and transitions
+- Professional hospital-inspired color scheme
 
-Includes a Search Bar to filter patients by name.
+### 6. Bonus Features ✅
+- **Add New Patient** form (local state update)
+- **Loading states** while fetching data
+- **Error handling** for failed API requests
+- **CRUD operations** (Create, Read, Update, Delete)
 
-Each card has a View Details button that opens a modal (or navigates to a details page).
+---
 
-🧠 State Management
+## 📸 Screenshots
 
-Managed using React Hooks (useState, useEffect).
+### Landing Page
+![Landing Page](./public/images/home.png)
 
-State includes:
+### Patient Dashboard
+![Patient Dashboard](./public/images/pateintlist.png)
 
-Patient list
+### Patient Details
+![Patient Details](./public/images/details.png)
 
-Search query
+### Mobile View
+![Mobile View](./public/images/mobile.png)
 
-Selected patient details
+### Add New Patient
+![Patient Details](./public/images/Add.png)
 
-💅 UI & Styling
+---
 
-Fully responsive (works on desktop & mobile).
+## 🛠️ Tech Stack
 
-Styled using Tailwind CSS for clean and modern design.
+- **Framework**: Next.js 14 (React 18)
+- **Styling**: Tailwind CSS
+- **State Management**: React Hooks
+- **Icons**: Lucide React
+- **Deployment**: Vercel
 
-🎁 Bonus Features (Optional)
+---
 
-“Add New Patient” form — allows adding a patient (local state only, no backend).
+## 🚀 Setup Instructions
 
-Loading & error states displayed while fetching patient data.
+### Prerequisites
+- Node.js (v18 or higher)
+- npm or yarn
 
-🧩 Tech Stack
-Category	Technology
-Frontend	React.js
-Styling	Tailwind CSS
-State Management	React Hooks
-Hosting	Vercel / Netlify
-API	JSONPlaceholder / Mock Data
-⚙️ Installation & Setup
-1️⃣ Clone the repository
-git clone https://github.com/<your-username>/jarurat-care-dashboard.git
-cd jarurat-care-dashboard
+### Installation Steps
 
-2️⃣ Install dependencies
-npm install
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/your-username/jarurat-care-dashboard.git
+   cd jarurat-care-dashboard
+   ```
 
-3️⃣ Run the development server
-npm run dev
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
+3. **Run the development server**
+   ```bash
+   npm run dev
+   ```
 
-Visit http://localhost:3000
- to view the app.
+4. **Open in browser**
+   
+   Visit [http://localhost:3000](http://localhost:3000)
 
+---
 
-🌍 Deployment
+## 📁 Project Structure
 
-You can deploy easily using:
+```
+jarurat-care-dashboard/
+├── app/
+│   ├── api/users/          # API endpoints
+│   ├── users/              # Patient pages
+│   ├── page.jsx            # Landing page
+│   └── layout.jsx          # Root layout
+├── components/
+│   └── SearchBar.jsx       # Reusable search component
+├── public/images/          # Screenshots
+└── README.md
+```
 
-Vercel
- — Recommended
+---
 
-Netlify
+## 🌐 Live Demo
 
-Deploy Steps (Vercel)
+**Deployed on Vercel**: [https://jarurat-care-dashboard.vercel.app](https://pateint-record.vercel.app)
 
-Push your project to GitHub.
+---
 
-Go to vercel.com
-, import your repo.
+## 🎯 Assignment Requirements Completion
 
-Wait for build → Get your live link. 🎉
+✅ Landing Page with header and navigation  
+✅ Patients Page with responsive card layout  
+✅ Search functionality to filter patients  
+✅ View Details button with navigation  
+✅ React Hooks for state management  
+✅ Responsive design (desktop + mobile)  
+✅ Add New Patient form (Bonus)  
+✅ Loading & error states (Bonus)  
+✅ GitHub repository with README  
+✅ Deployed on Vercel (Bonus)
 
-👩‍💻 Developer
+---
 
-Developed by: Raunak Kumar
-For: Internship Assignment at Jarurat Care
+## 👨‍💻 Developer
+
+**Raunak Kumar**  
+Internship Assignment for Jarurat Care  
 Date: October 17, 2025
+
+**Contact**:
+- GitHub: [@your-username](https://github.com/Rocky4554/Pateint-record)
+- Email: your.email@example.com
+
+---
+
+## 📝 Notes
+
+- Patient data is fetched from a mock API endpoint
+- All CRUD operations work with local state
+- Fully functional search and filter system
+- Responsive across all device sizes
+
+---
+
+Made with ❤️ for Jarurat Care Internship

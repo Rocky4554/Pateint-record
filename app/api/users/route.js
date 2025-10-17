@@ -5,10 +5,10 @@ import User from '../../../modals/User.js';
 export async function POST(request) {
   try {
     const body = await request.json();
-    const { name, email, age, sex, disease } = body;
+    const { name, email, age, sex, disease, address } = body; // ✅ include address
 
     await connectDB();
-    const user = await User.create({ name, email, age, sex, disease });
+    const user = await User.create({ name, email, age, sex, disease, address }); // ✅ save address
 
     return NextResponse.json({ success: true, data: user }, { status: 201 });
   } catch (error) {
@@ -51,10 +51,10 @@ export async function DELETE(request) {
 export async function PUT(request) {
   try {
     await connectDB();
-    const { id, name, email, age, sex, disease } = await request.json();
+    const { id, name, email, age, sex, disease, address } = await request.json(); // ✅ include address
     const updatedUser = await User.findByIdAndUpdate(
       id,
-      { name, email, age, sex, disease },
+      { name, email, age, sex, disease, address }, // ✅ update address
       { new: true }
     );
     return NextResponse.json({ success: !!updatedUser, data: updatedUser });
